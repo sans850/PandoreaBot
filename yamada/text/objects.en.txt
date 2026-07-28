@@ -1,0 +1,90 @@
+objects:
+  image: Image
+    desc: basic image, static or animated
+    scalemode: scale mode
+      fit: aspect fit
+      fill: aspect fill
+      stretch: stretch
+    displaymode: display mode
+      smooth: smooth
+      pixel: pixelated
+  miniavatar: Mini Avatar
+    desc: four images for mouth movement and blinking, with multiple states
+    input:
+      state: current state
+      activity: voice activity
+    anchor:
+      avatar: avatar center
+    avatarscale: avatar scale
+    movementscale: movement scale
+    preloadstates: preload states
+      onlycurrent: load only current state
+      loadall: load all states
+  dynamicavatar: Dynamic Avatar
+    desc: unlimited images, unlimited state groups, attach anything to anything
+    dynamics:
+      attach: attach
+      squashstretch: squash & stretch
+      move: move
+      rotate: rotate
+      skew: skew
+      scale: scale
+      fade: fade
+      tint: tint
+      shade: shade
+    fields:
+      pivot: pivot
+      tip: tip
+      layer: layer
+      multiplier: multiplier
+        rotation: rotation multiplier
+        scale: scale multiplier
+      angleunit: angle unit
+        degrees: degrees
+        radians: radians
+      smooth: smoothing
+      elasticity: elasticity
+      rotatelimit: rotation limit
+      scalelimit: scale limit
+      scaleforward: scale forward
+      scaleside: scale sides
+      followposition: follow position
+      followrotation: follow rotation
+      followskew: follow skew
+      followscale: follow scale
+      smoothposition: smooth position
+      smoothrotation: smooth rotation
+      smoothskew: smooth skew
+      smoothscale: smooth scale
+    nodes:
+      objinput: object input
+      position: position
+      rotation: rotation
+      skew: skew
+      scale: scale
+      opacity: opacity
+      color: color
+  honkavatar: HÖNK Avatar
+    desc: avatar created with the HÖNK app
+    input:
+      viseme: viseme activity
+      look: look point
+      emote: current emote
+    anchor:
+      avatar: avatar center
+    avatarscale: avatar scale
+  pngtuberplusavatar: PNGTuber Plus Avatar
+    desc: avatar created with the PNGTuber Plus app
+    input:
+      costume: current costume
+      activity: voice activity
+    anchor:
+      avatar: avatar center
+    avatarscale: avatar scale
+    timescale: ticks per second
+    bounceforce: bounce force
+    bouncegravity: bounce gravity
+    blinkchance: blink chance
+    blinkspeed: blink speed
+    costumebounce: bounce on costume change
+    texturefilter: texture filtering
